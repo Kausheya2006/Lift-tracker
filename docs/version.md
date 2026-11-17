@@ -13,7 +13,8 @@ The stored data format has its own version, the `v` field of the saved document 
 
 | Version | Date | Commit    | Summary |
 | --- | --- |-----------| --- |
-| 1.5.0 | Unreleased | `2a449aa` | Left and right tracking, README, MIT license, technical documentation |
+| 1.6.0 | 2026-11-17 | `b29a60e` | Drop sets, exercise reordering, PR fixes, sets prefilled from last session |
+| 1.5.0 | 2026-11-10 | `2a449aa` | Left and right tracking, README, MIT license, technical documentation |
 | 1.4.2 | 2026-11-10 | `793e48d` | Exercise list additions and renames |
 | 1.4.1 | 2026-11-10 | `f947a64` | Real exercise photos, modular `assets/` layout |
 | 1.3.0 | 2026-11-09 | `7a74f82` | Initial release |
@@ -29,7 +30,28 @@ Use the `Unreleased` heading for work in progress and rename it when releasing.
 
 ---
 
-## 1.5.0 - Unreleased
+## 1.6.0 - 2026-11-17
+
+Commit: `b29a60e` "Fixed PR bug - fix #1, Added drop-set + shuffling - fix #2", plus later changes committed after it.
+
+### Added
+
+- Drop sets: a lighter set added after a working set. They count towards volume and set count but never towards PRs or the top set.
+- Tapping a set number opens a menu to change the set type (normal, warm-up, drop) or delete the set.
+- Exercises in a day's log can be moved up and down.
+- README note that the Android Studio Run button can be used as well as the terminal.
+
+### Changed
+
+- Starting an exercise you have done before copies the sets (count, weight, reps, warm-up, drop and side) from your last session. New exercises keep the previous template logic.
+
+### Fixed
+
+- PR detection: warm-up and drop sets are ignored, equal-weight sets with more reps count, and bodyweight exercises score on reps.
+
+---
+
+## 1.5.0 - 2026-11-10
 
 Commit: `2a449aa`
 

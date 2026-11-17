@@ -9,7 +9,7 @@ Lift is an offline workout tracker for Android. It lets you define reusable work
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](app/src/main/assets/index.html)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](app/src/main/assets/css)
 [![Code style: Prettier](https://img.shields.io/badge/code%20style-Prettier-F7B93E?style=flat-square&logo=prettier&logoColor=black)](.prettierrc.json)
-[![Version](https://img.shields.io/badge/version-1.5.0-F2491C?style=flat-square)](docs/version.md)
+[![Version](https://img.shields.io/badge/version-1.6.0-F2491C?style=flat-square)](docs/version.md)
 [![License: MIT](https://img.shields.io/badge/license-MIT-2563EB?style=flat-square)](LICENSE)
 
 <p align="center">
@@ -86,6 +86,8 @@ cd Lift
 ```
 
 Open the `Lift` folder in Android Studio, wait for Gradle sync, and run the `app` configuration.
+
+You can also use Android Studio's green **Run** button (▶) to launch the app on a device or emulator, not just the terminal commands.
 
 ### Run in a desktop browser
 

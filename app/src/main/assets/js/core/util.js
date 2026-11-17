@@ -60,7 +60,7 @@ function toast(m) {
 
 const sdate = (d) => pd(d).toLocaleDateString(undefined, { month: 'short', day: 'numeric' });
 
-const APPV = '1.4';
+const APPV = '1.6.0';
 
 const fmtK = (v) => (v >= 10000 ? fmtN(Math.round(v / 100) / 10) + 'k' : String(Math.round(v)));
 

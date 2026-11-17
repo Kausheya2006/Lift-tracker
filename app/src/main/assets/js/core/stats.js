@@ -122,7 +122,30 @@ const vol = (L) =>
     );
 
 // Builds the starting sets. With split=true you get a left list and a right list.
+// If you've done the exercise before, the sets (count, weight, reps) are copied from your last session.
+function lastSets(id, date, split) {
+    for (const d of Object.keys(S.logs).sort().reverse()) {
+        if (d >= date) continue;
+        for (const en of S.logs[d].entries || []) {
+            if (en.ex !== id) continue;
+            let sets = en.sets.filter((s) => s.d);
+            if (!sets.length) sets = en.sets.filter((s) => s.w !== '' || s.r !== '');
+            if (!sets.length || sets.some((s) => !!s.side) !== !!split) continue;
+            return sets.map((s) => {
+                const o = { w: s.w, r: s.r, d: 0 };
+                if (s.wu) o.wu = 1;
+                if (s.dr) o.dr = s.dr;
+                if (s.side) o.side = s.side;
+                return o;
+            });
+        }
+    }
+    return null;
+}
+
 function mkSets(id, date, wu, n, reps, split) {
+    const prev = lastSets(id, date, split);
+    if (prev) return prev;
     const r = parseInt(reps) || '',
         out = [];
     (split ? ['L', 'R'] : ['']).forEach((side) => {
